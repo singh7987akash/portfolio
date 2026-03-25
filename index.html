@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Singh | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Akash Singh – Full Stack Developer skilled in ReactJS, NodeJS, C++, Java and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">AS</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Particles Background -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Akash<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#training" class="nav-link">Training</a></li>
+        <li><a href="#certificates" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#" class="nav-cta" id="nav-resume" target="_blank">Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Akash Singh</h1>
+      <div class="hero-typewriter">
+        <span id="typewriter"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">
+        A passionate Computer Science engineer building elegant digital experiences
+        with clean code and creative design.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="mailto:akashsinghuc@gmail.com" class="social-link" title="Email" id="social-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/akash-singh-68222628a/" target="_blank" class="social-link" title="LinkedIn" id="social-linkedin">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com/singh7987akash" target="_blank" class="social-link" title="GitHub" id="social-github">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="tel:+917088898118" class="social-link" title="Phone" id="social-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 1.18 2 2 0 014 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-ring-2"></div>
+        <div class="avatar-core">
+          <img src="profile.jpg" alt="Akash Singh" class="profile-img" />
+        </div>
+      </div>
+      <div class="floating-badge badge-1"><span>C++</span></div>
+      <div class="floating-badge badge-2"><span>React</span></div>
+      <div class="floating-badge badge-3"><span>Node</span></div>
+      <div class="floating-badge badge-4"><span>Java</span></div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════ ABOUT ══════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Akash Singh</strong>, a Computer Science & Engineering student at
+            <strong>Lovely Professional University</strong> (Punjab, India), with a passion for
+            building full-stack web applications and solving complex algorithmic problems.
+          </p>
+          <p>
+            With hands-on experience in <strong>ReactJS, NodeJS, PHP, C++, and Java</strong>,
+            I love turning ideas into production-ready products. I'm driven by curiosity,
+            a love for clean code, and a constant desire to grow.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Certificates</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">6.11</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-education reveal">
+          <h3>Education</h3>
+          <div class="edu-timeline">
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div class="edu-info">
+                <span class="edu-year">Since Aug 2023</span>
+                <h4>B.Tech – CSE</h4>
+                <p>Lovely Professional University, Punjab</p>
+                <span class="edu-grade">CGPA: 6.11</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div class="edu-info">
+                <span class="edu-year">Apr 2021 – Mar 2022</span>
+                <h4>Intermediate (12th)</h4>
+                <p>Jaycees Public School, Rudrapur, U.S. Nagar</p>
+                <span class="edu-grade">68.6%</span>
+              </div>
+            </div>
+            <div class="edu-item">
+              <div class="edu-dot"></div>
+              <div class="edu-info">
+                <span class="edu-year">Apr 2020 – Mar 2021</span>
+                <h4>Matriculation (10th)</h4>
+                <p>Jaycees Public School, Rudrapur, U.S. Nagar</p>
+                <span class="edu-grade">89%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ SKILLS ══════════════════ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">PHP</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Frameworks & Libraries</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">ReactJS</span>
+            <span class="skill-tag">NodeJS</span>
+            <span class="skill-tag">Express</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">TailwindCSS</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg>
+          </div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">Vercel</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Core Fundamentals</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">OS</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">OOPs</span>
+            <span class="skill-tag">SDLC</span>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Time Management</span>
+            <span class="skill-tag">Problem-Solving</span>
+            <span class="skill-tag">Adaptability</span>
+            <span class="skill-tag">Quick Learner</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ PROJECTS ══════════════════ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" id="proj-fittrack">
+          <div class="project-header">
+            <div class="project-icon">🏋️</div>
+            <div class="project-links">
+              <a href="https://github.com/singh7987akash" target="_blank" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-date">May 2025 – April 2025</p>
+            <h3 class="project-title">Fit Track</h3>
+            <p class="project-subtitle">Exercise Progress Tracking Website</p>
+            <ul class="project-bullets">
+              <li>Implemented real-time progress graphs and personalized performance insights to enhance engagement.</li>
+              <li>Modeled user activity to facilitate goal setting and trend analysis; optimized front-end rendering to decrease load time.</li>
+              <li>Integrated interactive visual components to enable smooth progress tracking.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>PHP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="proj-orderbot">
+          <div class="project-header">
+            <div class="project-icon">🤖</div>
+            <div class="project-links">
+              <a href="https://github.com/singh7987akash" target="_blank" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-date">Jun 2024 – Dec 2024</p>
+            <h3 class="project-title">Order Tracking Bot</h3>
+            <p class="project-subtitle">AI-Powered Customer Support Chatbot</p>
+            <ul class="project-bullets">
+              <li>Developed an order-tracking chatbot using JavaScript to automate customer order inquiries and provide real-time status updates.</li>
+              <li>Enhanced customer experience by reducing response time by <strong>50%</strong> through system-driven request handling.</li>
+              <li>Streamlined the order-retrieval process for faster, more efficient, and dependable information delivery.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" id="proj-raise">
+          <div class="project-header">
+            <div class="project-icon">💙</div>
+            <div class="project-links">
+              <a href="https://github.com/singh7987akash" target="_blank" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-date">Nov 2025 – Dec 2025</p>
+            <h3 class="project-title">Raise</h3>
+            <p class="project-subtitle">Crowdfunding Platform for Social Causes</p>
+            <ul class="project-bullets">
+              <li>Developed a full-stack crowdfunding platform connecting individual donors with verified social causes and non-profits.</li>
+              <li>Engineered a secure payment integration to facilitate seamless cross-border transactions.</li>
+              <li>Implemented a real-time progress tracking dashboard to show live funding updates for active campaigns.</li>
+            </ul>
+          </div>
+          <div class="project-footer">
+            <div class="project-tech">
+              <span>Full-Stack</span><span>Node</span><span>React</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ TRAINING ══════════════════ -->
+  <section id="training" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Learning Journey</span>
+        <h2 class="section-title">Training</h2>
+      </div>
+      <div class="training-card reveal">
+        <div class="training-icon">🎓</div>
+        <div class="training-content">
+          <div class="training-meta">
+            <span class="training-date">Jun 2025 – Aug 2025</span>
+            <span class="training-org">Centre for Professional Enhancement</span>
+          </div>
+          <h3>Mastering C++: From Object-Oriented Programming to Dynamic Programming</h3>
+          <ul class="training-bullets">
+            <li>Improved problem-solving skills through hands-on implementation of dynamic programming and data structures.</li>
+            <li>Strengthened command over core C++ syntax, memory management, and algorithmic logic for real-world development.</li>
+            <li>Applied Object-Oriented Programming principles to design modular and reusable C++ applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CERTIFICATES ══════════════════ -->
+  <section id="certificates" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Certificates</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal" id="cert-1">
+          <div class="cert-badge">📜</div>
+          <div class="cert-info">
+            <h4>Responsive Web Design</h4>
+            <span class="cert-issuer">freeCodeCamp</span>
+            <span class="cert-date">Nov 2025</span>
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-2">
+          <div class="cert-badge">📜</div>
+          <div class="cert-info">
+            <h4>Data Structures and Algorithms</h4>
+            <span class="cert-issuer">iamneo</span>
+            <span class="cert-date"></span>
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-3">
+          <div class="cert-badge">📜</div>
+          <div class="cert-info">
+            <h4>Mastering C++: Basic to Beyond</h4>
+            <span class="cert-issuer">CipherSchools</span>
+            <span class="cert-date">Mar 2024</span>
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-4">
+          <div class="cert-badge">📜</div>
+          <div class="cert-info">
+            <h4>Java Programming</h4>
+            <span class="cert-issuer">iamneo</span>
+            <span class="cert-date">Jan 2024</span>
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-5">
+          <div class="cert-badge">📜</div>
+          <div class="cert-info">
+            <h4>Bootcamp on Deep Learning & Deployment on Web</h4>
+            <span class="cert-issuer">GIEST</span>
+            <span class="cert-date">May 2023</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ CONTACT ══════════════════ -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">I'm open to opportunities, collaborations, and freelance projects. Let's build something great together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal" id="contact-email">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+          </div>
+          <h4>Email</h4>
+          <a href="mailto:akashsinghuc@gmail.com">akashsinghuc@gmail.com</a>
+        </div>
+        <div class="contact-card reveal" id="contact-phone">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 012 1.18 2 2 0 014 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <h4>Phone</h4>
+          <a href="tel:+917088898118">+91 7088898118</a>
+        </div>
+        <div class="contact-card reveal" id="contact-linkedin">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <h4>LinkedIn</h4>
+          <a href="https://www.linkedin.com/in/akash-singh-68222628a/" target="_blank">akash-singh-68222628a</a>
+        </div>
+        <div class="contact-card reveal" id="contact-github">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </div>
+          <h4>GitHub</h4>
+          <a href="https://github.com/singh7987akash" target="_blank">singh7987akash</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <p class="footer-text">Designed & Built by <strong>Akash Singh</strong> &nbsp;•&nbsp; 2025</p>
+      <p class="footer-sub">Made with ❤️ using HTML, CSS & JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
